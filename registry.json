@@ -1,4 +1,4 @@
-{"fetched_utc":"2026-12-13T21:48:10Z","studies":[
+{"fetched_utc":"2026-12-20T12:28:12Z","studies":[
 {"protocolSection":{"identificationModule":{"nctId":"NCT06830642","briefTitle":"Study of the Oral Treatment MTR-601 in Cervical Dystonia"},"statusModule":{"statusVerifiedDate":"2026-08","overallStatus":"TERMINATED","whyStopped":"Pending further safety evaluation","lastUpdatePostDateStruct":{"date":"2026-09-17"}},"designModule":{"enrollmentInfo":{"count":38}}}}
 ,
 {"protocolSection":{"identificationModule":{"nctId":"NCT07140874","briefTitle":"Zinc as an Adjunctive Therapy for Cervical Dystonia"},"statusModule":{"statusVerifiedDate":"2026-08","overallStatus":"ACTIVE_NOT_RECRUITING","lastUpdatePostDateStruct":{"date":"2026-12-03"}},"designModule":{"enrollmentInfo":{"count":25}}}}
@@ -21,5 +21,5 @@
 ,
 {"protocolSection":{"identificationModule":{"nctId":"NCT03178149","briefTitle":"A Study of the Safety and Tolerability of ASP7317 in Senior Adults Who Are Losing Their Clear, Sharp Central Vision Due to Geographic Atrophy Secondary to Dry Age-related Macular Degeneration"},"statusModule":{"statusVerifiedDate":"2026-11","overallStatus":"RECRUITING","lastUpdatePostDateStruct":{"date":"2026-11-19"}},"designModule":{"enrollmentInfo":{"count":42}}}}
 ,
-{"protocolSection":{"identificationModule":{"nctId":"NCT07770828","briefTitle":"Phase 3 Study to Assess Efficacy, Safety & Tolerability of OCU410 For Geographic Atrophy Secondary to Dry AMD"},"statusModule":{"statusVerifiedDate":"2026-08","overallStatus":"RECRUITING","lastUpdatePostDateStruct":{"date":"2026-08-19"}},"designModule":{"enrollmentInfo":{"count":237}}}}
+{"protocolSection":{"identificationModule":{"nctId":"NCT07770828","briefTitle":"Phase 3 Study to Assess Efficacy, Safety & Tolerability of OCU410 For Geographic Atrophy Secondary to Dry AMD"},"statusModule":{"statusVerifiedDate":"2026-12","overallStatus":"RECRUITING","lastUpdatePostDateStruct":{"date":"2026-12-16"}},"designModule":{"enrollmentInfo":{"count":240}}}}
 ]}
